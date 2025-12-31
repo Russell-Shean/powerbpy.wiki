@@ -18,8 +18,8 @@
 * add_image()
 * add text_allignment option to add_text_box()
 * add_deneb_chart()
-* add a parse_html argument to add_text_box() to allow the user to pass the following html tags: <br>, <p>, <strong>, <em>, <url>
-  * Maybe also <li>, <ul>, <ol>
+* add a parse_html argument to add_text_box() to allow the user to pass the following html tags: `<br>`, `<p>`, `<strong>`, `<em>`, `<url>`
+  * Maybe also `<li>`, `<ul>`, `<ol>`
   * OR make a text runs argument: dictionary with: 1. size, 2. embellishment, 3. new lines, 4. urls
 * add_html()
 
