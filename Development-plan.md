@@ -8,3 +8,11 @@
 * Check that the dashboard actually worked not just that the python code didn't return any errors
   * Maybe run Power BI on a windows runner and then screenshot the result and compare to a standard image?
   * Check that the json files match a standard? 
+
+# Find additional dashboards to recreate
+* Wow: https://workout-wednesday.com/power-bi-challenges/
+* Fabric Gallery: https://community.fabric.microsoft.com/t5/Galleries/ct-p/PBI_Comm_Galleries
+
+# Longer-term ideas
+* Ai wrapper
+* Reverse engineer existing dashboards
